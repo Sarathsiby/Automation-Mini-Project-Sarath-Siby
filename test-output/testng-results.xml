@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-10T00:28:26 IST" name="CrossBrowserSuite" finished-at="2025-12-10T00:28:40 IST" duration-ms="14167">
+    <groups>
+    </groups>
+    <test started-at="2025-12-10T00:28:26 IST" name="EdgeTest" finished-at="2025-12-10T00:28:37 IST" duration-ms="11206">
+      <class name="ShoppingSite.limeroad">
+        <test-method is-config="true" signature="browserSetup(java.lang.String)[pri:0, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:26 IST" name="browserSetup" finished-at="2025-12-10T00:28:29 IST" duration-ms="3317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method signature="openMenSection()[pri:0, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:29 IST" name="openMenSection" finished-at="2025-12-10T00:28:30 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openMenSection -->
+        <test-method signature="selectCategory()[pri:1, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:30 IST" name="selectCategory" finished-at="2025-12-10T00:28:31 IST" duration-ms="1101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectCategory -->
+        <test-method signature="selectProduct()[pri:2, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:31 IST" name="selectProduct" finished-at="2025-12-10T00:28:32 IST" duration-ms="929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectProduct -->
+        <test-method signature="chooseSize()[pri:3, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:32 IST" name="chooseSize" finished-at="2025-12-10T00:28:33 IST" duration-ms="929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chooseSize -->
+        <test-method signature="addToCartAndBuy()[pri:4, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:33 IST" name="addToCartAndBuy" finished-at="2025-12-10T00:28:37 IST" duration-ms="4150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartAndBuy -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ShoppingSite.limeroad@4b2bac3f]" started-at="2025-12-10T00:28:37 IST" name="tearDown" finished-at="2025-12-10T00:28:37 IST" duration-ms="453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- ShoppingSite.limeroad -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2025-12-10T00:28:26 IST" name="ChromeTest" finished-at="2025-12-10T00:28:40 IST" duration-ms="14167">
+      <class name="ShoppingSite.limeroad">
+        <test-method is-config="true" signature="browserSetup(java.lang.String)[pri:0, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:26 IST" name="browserSetup" finished-at="2025-12-10T00:28:30 IST" duration-ms="3697" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method signature="openMenSection()[pri:0, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:30 IST" name="openMenSection" finished-at="2025-12-10T00:28:32 IST" duration-ms="1808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openMenSection -->
+        <test-method signature="selectCategory()[pri:1, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:32 IST" name="selectCategory" finished-at="2025-12-10T00:28:33 IST" duration-ms="1308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectCategory -->
+        <test-method signature="selectProduct()[pri:2, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:33 IST" name="selectProduct" finished-at="2025-12-10T00:28:34 IST" duration-ms="1002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectProduct -->
+        <test-method signature="chooseSize()[pri:3, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:34 IST" name="chooseSize" finished-at="2025-12-10T00:28:35 IST" duration-ms="1294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chooseSize -->
+        <test-method signature="addToCartAndBuy()[pri:4, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:35 IST" name="addToCartAndBuy" finished-at="2025-12-10T00:28:40 IST" duration-ms="4793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartAndBuy -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:ShoppingSite.limeroad@7530ad9c]" started-at="2025-12-10T00:28:40 IST" name="tearDown" finished-at="2025-12-10T00:28:40 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- ShoppingSite.limeroad -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>
